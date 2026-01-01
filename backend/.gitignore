@@ -1,0 +1,38 @@
+# Python / backend
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.pyc
+.Python
+env/
+venv/
+.venv/
+venv/
+pip-wheel-metadata/
+*.egg-info/
+build/
+dist/
+
+# Virtual envs and env files
+.env
+.env.*
+.env.local
+
+# SQLite
+*.db
+*.sqlite3
+
+# Migrations cache
+alembic/__pycache__/
+
+# IDEs / OS
+.vscode/
+.idea/
+.DS_Store
+
+# Logs / test caches
+*.log
+coverage/
+.coverage
+.pytest_cache/

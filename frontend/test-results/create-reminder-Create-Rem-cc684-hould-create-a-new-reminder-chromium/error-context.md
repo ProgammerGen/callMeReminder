@@ -1,0 +1,408 @@
+# Page snapshot
+
+```yaml
+- generic:
+  - generic:
+    - complementary:
+      - generic:
+        - generic:
+          - generic:
+            - generic:
+              - img
+            - heading [level=2]: Filters
+          - paragraph: Filter reminders by status
+        - navigation:
+          - button:
+            - img
+            - generic: All
+            - generic: "0"
+          - button:
+            - img
+            - generic: Scheduled
+            - generic: "0"
+          - button:
+            - img
+            - generic: Completed
+            - generic: "0"
+          - button:
+            - img
+            - generic: Failed
+            - generic: "0"
+          - button:
+            - img
+            - generic: Snoozed
+            - generic: "0"
+    - generic:
+      - banner:
+        - generic:
+          - generic:
+            - generic:
+              - img
+            - generic:
+              - heading [level=1]: Call Me Reminder
+              - paragraph: Never miss an important call
+          - generic:
+            - button:
+              - img
+              - generic: Toggle theme
+            - button:
+              - img
+              - text: Logout
+      - main:
+        - generic:
+          - generic:
+            - generic: "0"
+            - generic: Total Reminders
+          - generic:
+            - generic: "0"
+            - generic: Scheduled
+          - generic:
+            - generic: "0"
+            - generic: Completed
+          - generic:
+            - generic: "0"
+            - generic: Failed
+          - generic:
+            - generic: "0"
+            - generic: Snoozed
+        - generic:
+          - generic:
+            - generic:
+              - img
+              - textbox:
+                - /placeholder: Search reminders...
+          - button [expanded]:
+            - img
+            - text: Create Reminder
+        - generic:
+          - tablist:
+            - tab [selected]:
+              - img
+              - text: List View
+            - tab:
+              - img
+              - text: Calendar
+            - tab:
+              - img
+              - text: Activity
+          - tabpanel:
+            - generic:
+              - generic:
+                - generic:
+                  - img
+                - heading [level=3]: No reminders yet
+                - paragraph: Create your first reminder to get started with automated call reminders
+                - generic:
+                  - button:
+                    - img
+                    - text: Create Your First Reminder
+  - list:
+    - listitem:
+      - generic:
+        - generic: Welcome!
+        - generic: You have been logged in successfully.
+      - button:
+        - img
+  - alert
+  - dialog "Create New Reminder" [active] [ref=e2]:
+    - generic [ref=e3]:
+      - heading "Create New Reminder" [level=2] [ref=e4]
+      - paragraph [ref=e5]: Schedule a reminder that will call you at the specified time
+    - generic [ref=e6]:
+      - generic [ref=e7]:
+        - generic [ref=e8]: Title*
+        - textbox "Title*" [ref=e9]:
+          - /placeholder: e.g., Doctor Appointment
+          - text: Test Reminder
+        - paragraph [ref=e10]: 13/20 characters
+      - generic [ref=e11]:
+        - generic [ref=e12]: Message*
+        - textbox "Message*" [ref=e13]:
+          - /placeholder: Enter the message for your reminder call...
+          - text: This is a test reminder message
+        - paragraph [ref=e14]: 31/200 characters - This message will be spoken during the call
+      - generic [ref=e15]:
+        - generic [ref=e16]: Phone Number*
+        - generic [ref=e17]:
+          - generic [ref=e18]:
+            - combobox "Phone number country" [ref=e19] [cursor=pointer]:
+              - option "International"
+              - option "Afghanistan"
+              - option "Åland Islands"
+              - option "Albania"
+              - option "Algeria"
+              - option "American Samoa"
+              - option "Andorra"
+              - option "Angola"
+              - option "Anguilla"
+              - option "Antigua and Barbuda"
+              - option "Argentina"
+              - option "Armenia"
+              - option "Aruba"
+              - option "Ascension Island"
+              - option "Australia"
+              - option "Austria"
+              - option "Azerbaijan"
+              - option "Bahamas"
+              - option "Bahrain"
+              - option "Bangladesh"
+              - option "Barbados"
+              - option "Belarus"
+              - option "Belgium"
+              - option "Belize"
+              - option "Benin"
+              - option "Bermuda"
+              - option "Bhutan"
+              - option "Bolivia"
+              - option "Bonaire, Sint Eustatius and Saba"
+              - option "Bosnia and Herzegovina"
+              - option "Botswana"
+              - option "Brazil"
+              - option "British Indian Ocean Territory"
+              - option "Brunei Darussalam"
+              - option "Bulgaria"
+              - option "Burkina Faso"
+              - option "Burundi"
+              - option "Cambodia"
+              - option "Cameroon"
+              - option "Canada"
+              - option "Cape Verde"
+              - option "Cayman Islands"
+              - option "Central African Republic"
+              - option "Chad"
+              - option "Chile"
+              - option "China"
+              - option "Christmas Island"
+              - option "Cocos (Keeling) Islands"
+              - option "Colombia"
+              - option "Comoros"
+              - option "Congo"
+              - option "Congo, Democratic Republic of the"
+              - option "Cook Islands"
+              - option "Costa Rica"
+              - option "Cote d'Ivoire"
+              - option "Croatia"
+              - option "Cuba"
+              - option "Curaçao"
+              - option "Cyprus"
+              - option "Czech Republic"
+              - option "Denmark"
+              - option "Djibouti"
+              - option "Dominica"
+              - option "Dominican Republic"
+              - option "Ecuador"
+              - option "Egypt"
+              - option "El Salvador"
+              - option "Equatorial Guinea"
+              - option "Eritrea"
+              - option "Estonia"
+              - option "Ethiopia"
+              - option "Falkland Islands"
+              - option "Faroe Islands"
+              - option "Federated States of Micronesia"
+              - option "Fiji"
+              - option "Finland"
+              - option "France"
+              - option "French Guiana"
+              - option "French Polynesia"
+              - option "Gabon"
+              - option "Gambia"
+              - option "Georgia"
+              - option "Germany"
+              - option "Ghana"
+              - option "Gibraltar"
+              - option "Greece"
+              - option "Greenland"
+              - option "Grenada"
+              - option "Guadeloupe"
+              - option "Guam"
+              - option "Guatemala"
+              - option "Guernsey"
+              - option "Guinea"
+              - option "Guinea-Bissau"
+              - option "Guyana"
+              - option "Haiti"
+              - option "Holy See (Vatican City State)"
+              - option "Honduras"
+              - option "Hong Kong"
+              - option "Hungary"
+              - option "Iceland"
+              - option "India"
+              - option "Indonesia"
+              - option "Iran"
+              - option "Iraq"
+              - option "Ireland"
+              - option "Isle of Man"
+              - option "Israel"
+              - option "Italy"
+              - option "Jamaica"
+              - option "Japan"
+              - option "Jersey"
+              - option "Jordan"
+              - option "Kazakhstan"
+              - option "Kenya"
+              - option "Kiribati"
+              - option "Kosovo"
+              - option "Kuwait"
+              - option "Kyrgyzstan"
+              - option "Laos"
+              - option "Latvia"
+              - option "Lebanon"
+              - option "Lesotho"
+              - option "Liberia"
+              - option "Libya"
+              - option "Liechtenstein"
+              - option "Lithuania"
+              - option "Luxembourg"
+              - option "Macao"
+              - option "Madagascar"
+              - option "Malawi"
+              - option "Malaysia"
+              - option "Maldives"
+              - option "Mali"
+              - option "Malta"
+              - option "Marshall Islands"
+              - option "Martinique"
+              - option "Mauritania"
+              - option "Mauritius"
+              - option "Mayotte"
+              - option "Mexico"
+              - option "Moldova"
+              - option "Monaco"
+              - option "Mongolia"
+              - option "Montenegro"
+              - option "Montserrat"
+              - option "Morocco"
+              - option "Mozambique"
+              - option "Myanmar"
+              - option "Namibia"
+              - option "Nauru"
+              - option "Nepal"
+              - option "Netherlands"
+              - option "New Caledonia"
+              - option "New Zealand"
+              - option "Nicaragua"
+              - option "Niger"
+              - option "Nigeria"
+              - option "Niue"
+              - option "Norfolk Island"
+              - option "North Korea"
+              - option "North Macedonia"
+              - option "Northern Mariana Islands"
+              - option "Norway"
+              - option "Oman"
+              - option "Pakistan"
+              - option "Palau"
+              - option "Palestine"
+              - option "Panama"
+              - option "Papua New Guinea"
+              - option "Paraguay"
+              - option "Peru"
+              - option "Philippines"
+              - option "Poland"
+              - option "Portugal"
+              - option "Puerto Rico"
+              - option "Qatar"
+              - option "Reunion"
+              - option "Romania"
+              - option "Russia"
+              - option "Rwanda"
+              - option "Saint Barthélemy"
+              - option "Saint Helena"
+              - option "Saint Kitts and Nevis"
+              - option "Saint Lucia"
+              - option "Saint Martin (French Part)"
+              - option "Saint Pierre and Miquelon"
+              - option "Saint Vincent and the Grenadines"
+              - option "Samoa"
+              - option "San Marino"
+              - option "Sao Tome and Principe"
+              - option "Saudi Arabia"
+              - option "Senegal"
+              - option "Serbia"
+              - option "Seychelles"
+              - option "Sierra Leone"
+              - option "Singapore"
+              - option "Sint Maarten"
+              - option "Slovakia"
+              - option "Slovenia"
+              - option "Solomon Islands"
+              - option "Somalia"
+              - option "South Africa"
+              - option "South Korea"
+              - option "South Sudan"
+              - option "Spain"
+              - option "Sri Lanka"
+              - option "Sudan"
+              - option "Suriname"
+              - option "Svalbard and Jan Mayen"
+              - option "Swaziland"
+              - option "Sweden"
+              - option "Switzerland"
+              - option "Syria"
+              - option "Taiwan"
+              - option "Tajikistan"
+              - option "Tanzania"
+              - option "Thailand"
+              - option "Timor-Leste"
+              - option "Togo"
+              - option "Tokelau"
+              - option "Tonga"
+              - option "Trinidad and Tobago"
+              - option "Tristan da Cunha"
+              - option "Tunisia"
+              - option "Turkey"
+              - option "Turkmenistan"
+              - option "Turks and Caicos Islands"
+              - option "Tuvalu"
+              - option "Uganda"
+              - option "Ukraine"
+              - option "United Arab Emirates"
+              - option "United Kingdom"
+              - option "United States" [selected]
+              - option "Uruguay"
+              - option "Uzbekistan"
+              - option "Vanuatu"
+              - option "Venezuela"
+              - option "Vietnam"
+              - option "Virgin Islands, British"
+              - option "Virgin Islands, U.S."
+              - option "Wallis and Futuna"
+              - option "Western Sahara"
+              - option "Yemen"
+              - option "Zambia"
+              - option "Zimbabwe"
+            - img [ref=e21]
+          - textbox "Phone Number*" [ref=e23]: +1 415 555 2671
+        - paragraph [ref=e24]: Enter phone number with country code
+      - generic [ref=e25]:
+        - generic [ref=e26]:
+          - generic [ref=e27]: Date*
+          - button "December 31st, 2025" [ref=e29] [cursor=pointer]:
+            - img [ref=e30]
+            - text: December 31st, 2025
+        - generic [ref=e32]:
+          - generic [ref=e33]: Time*
+          - button "5:11 PM" [ref=e35] [cursor=pointer]:
+            - img [ref=e36]
+            - text: 5:11 PM
+          - alert [ref=e39]: Scheduled time must be at least 1 minute in the future
+      - generic [ref=e40]:
+        - text: Timezone
+        - textbox "Timezone" [ref=e41]: Asia/Karachi
+        - paragraph [ref=e42]: Automatically detected from your browser
+      - generic [ref=e43]:
+        - text: Recurrence
+        - combobox [ref=e44] [cursor=pointer]:
+          - generic: None
+          - img [ref=e45]
+        - combobox [ref=e47]
+      - generic [ref=e48]:
+        - button "Cancel" [ref=e49] [cursor=pointer]
+        - button "Create Reminder" [ref=e50] [cursor=pointer]:
+          - img [ref=e51]
+          - text: Create Reminder
+    - button "Close" [ref=e52] [cursor=pointer]:
+      - img [ref=e53]
+      - generic [ref=e56]: Close
+```
